@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "notes": "Trial Update",
-  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.1/app-release.apk"
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "notes": "Live OTA update test",
+  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.2/app-release.apk"
 }
