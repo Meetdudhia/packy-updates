@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "notes": "Moved Bin, Edit Homepage, Language, Theme, and Zip Backup under Settings; UI and VITRO AI upgrades.",
-  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.3/app-release.apk"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "notes": "Unified ERP workspace, 1-lot timelines, packer lock, landed cost snapshots, A5 slip customization, and VITRO AI upgrades.",
+  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.4/app-release.apk"
 }
