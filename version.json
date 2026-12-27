@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "notes": "Unified ERP workspace, 1-lot timelines, packer lock, landed cost snapshots, A5 slip customization, and VITRO AI upgrades.",
-  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.4/app-release.apk"
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "notes": "Restored original theme and navbar, wired Seconds to packing lots, live A5 slip preview, consolidated Settings, and upgraded VITRO AI.",
+  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.5/app-release.apk"
 }
