@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "notes": "Added Receive Goods live cards & second goods card, strict split-lot lock, upgraded Karigar form, VITRO graphs/tables, and Home/More cleanup.",
-  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.8/app-release.apk"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "notes": "Fixed Receive Goods photo picker crash, once-per-version update notification, and Receive Goods live cards.",
+  "apkUrl": "https://github.com/Meetdudhia/packy-updates/releases/download/v1.0.9/app-release.apk"
 }
